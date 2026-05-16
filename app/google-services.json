@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1095315474840",
+    "project_id": "nammahomestay-ec80c",
+    "storage_bucket": "nammahomestay-ec80c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1095315474840:android:958a3f1c0f06de644bc3ed",
+        "android_client_info": {
+          "package_name": "com.example.nammahomestay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqn-BaTlkDvFot1Zf6PpgViWpW8Zpeh_c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
